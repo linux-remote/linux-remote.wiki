@@ -21,7 +21,7 @@ iframe 同源， 跟直接引用一样，非常危险。
 使用 sandbox = "allow-scripts"  `window.parent.location` 会报错。
 两个相同域名的 iframe 互相操作， 只要一个设置了 sandbox = "allow-scripts" `window.parent.location` 会报错。
 ## 最终策略
-使用: **非同源** + **sandbox = "allow-scripts"** + **data URL**
+使用: **非同源 data URL** + **sandbox = "allow-scripts"**
 
 ## MDN
 
