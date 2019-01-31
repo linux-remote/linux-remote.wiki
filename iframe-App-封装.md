@@ -15,8 +15,7 @@ iframe 同源， 跟直接引用一样，非常危险。
 ## 最终策略
 使用非同源 URL + sandbox = "allow-scripts"
 
-### MDN
-脚本试图访问的框架内容必须遵守同源策略，并且无法访问非同源的window对象的几乎所有属性。同源策略同样适用于子窗体访问父窗体的window对象。跨域通信可以通过window.postMessage来实现。
+## MDN
 
 https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/iframe
 
