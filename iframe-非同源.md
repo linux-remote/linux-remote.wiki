@@ -1,6 +1,6 @@
 子 iframe 仿问 父级：`window.parent` 会仿问到很少属性和方法。其中包括 `location` 可操作。仿问其它属性直接报错。
 
-父 仿问 子 iframe `iframeDom.contentWindow` 同上。
+父级 仿问 子 iframe `iframeDom.contentWindow` 限制跟 子 iframe 仿问 父级 一样。
 
 
 
