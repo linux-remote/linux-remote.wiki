@@ -8,6 +8,7 @@ iframe 同源， 跟直接引用一样，非常危险。
 不安全之处: iframe 可以改变 当前路由。
 `window.parent.location.href = '/abd';`
 
+注：非同源包括只端口不同的域。
 ## 沙箱
 使用 sandbox 有 iframe 有 JS 会报错。
 使用 sandbox = "allow-scripts" 允许执行脚本。
