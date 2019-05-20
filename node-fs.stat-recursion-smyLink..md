@@ -1,11 +1,10 @@
 ```js
 var fs = require('fs');
-const stat = fs.lstatSync('./abc.link');
-const stat2 = fs.lstatSync('./abc.link.link');
+
 
 console.log('lstat abc', fs.lstatSync('./abc').ino);
-console.log('lstat abc.link', stat.ino);
-console.log('lstat abc.link.link', stat2.ino);
+console.log('lstat abc.link', fs.lstatSync('./abc.link').ino);
+console.log('lstat abc.link.link', fs.lstatSync('./abc.link.link').ino);
 console.log('stat abc', fs.statSync('./abc').ino);
 console.log('stat abc.link', fs.statSync('./abc.link').ino);
 console.log('stat abc.link.link', fs.statSync('./abc.link.link').ino);
