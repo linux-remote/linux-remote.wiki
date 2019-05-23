@@ -1,4 +1,4 @@
-### mv 双引号包裹的名字竟然不起作用。
+### mv,cp,ln 等 双引号包裹的名字竟然不起作用。
 ```
 mv "/home/dw/fs2/sss.js-SymLink" "-Ya49vRe-skZWvxszWFUIazMCzNQBIUV"
 mv: invalid option -- 'Y'
