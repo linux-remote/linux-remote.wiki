@@ -1,6 +1,8 @@
-# 不用停服务泛域名证书生成
+# 不用停服务证书生成
+### 不可使用泛域名 
+https://community.letsencrypt.org/t/wildcard-certificate-using-webroot-certbot/56586/2
 
-./certbot-auto --webroot --webroot-path /opt/public/.well-known/acme-challenge/ -m hezedu@hotmail.com --agree-tos --server https://acme-v02.api.letsencrypt.org/directory -d "*.linux-remote.org" --preferred-challenges dns-01 certonly
+<del>./certbot-auto --webroot --webroot-path /opt/public/.well-known/acme-challenge/ -m hezedu@hotmail.com --agree-tos --server https://acme-v02.api.letsencrypt.org/directory -d "*.linux-remote.org" --preferred-challenges dns-01 certonly</de>
 
 https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/
 location ^~ /.well-known/acme-challenge/ {
