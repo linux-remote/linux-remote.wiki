@@ -2,22 +2,22 @@
 [不使用泛域名](https://community.letsencrypt.org/t/wildcard-certificate-using-webroot-certbot/56586/2)
 
 Dev 有用的参数: `--dry-run`
-## 生成
+# 生成
 ./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/public -d linux-remote.org -d register.linux-remote.org -d  demo.linux-remote.org
 
 [参考](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)
-### 坑
+## 坑
 certbot 的临时文件不是直接放在 webroot 的，而是 webroot 下的 `.well-known/acme-challenge/`。 所以你需要: `mkdir -p .well-known/acme-challenge/`
-## Renew
+# Renew
 `./certbot-auto renew`
 
 90天有效期。需在过期前 30 天 renew.
-### 坑
-#### 配置文件
+## 坑
+### 配置文件
 
 它是根据 /etc/letsencrypt/renewal/你的域名.conf 来更新的。如果你之前用了ngnix 后来又不用了，就得修改该配置文件。我是删了，结果只好拷了个别的过来。
 
-#### 删除不要的域名
+### 删除不要的域名
 
 需要清理下面三个文件夹：
 
