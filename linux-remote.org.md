@@ -6,4 +6,4 @@ https://community.letsencrypt.org/t/wildcard-certificate-using-webroot-certbot/5
 
 https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/
 
-certbot certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /var/www/letsencrypt --domains linux-remote.org register.linux-remote.org demo.linux-remote.org static.linux-remote.org api.linux-remote.org
+./certbot-auto --dry-run certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/public -d linux-remote.org -d register.linux-remote.org -d  demo.linux-remote.org
