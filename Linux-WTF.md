@@ -17,5 +17,6 @@ Try 'mkdir --help' for more information.
 加上 `--`
 ```
 mkdir -- '-ccc'
+// no problem
 ```
 引用： https://www.linuxquestions.org/questions/linux-software-2/problem-with-mv-and-cp-771043/
