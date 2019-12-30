@@ -20,3 +20,4 @@ mkdir -- '-ccc'
 // no problem
 ```
 引用： https://www.linuxquestions.org/questions/linux-software-2/problem-with-mv-and-cp-771043/
+## Username can be not same.
