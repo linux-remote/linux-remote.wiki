@@ -12,4 +12,4 @@
 html 文件会每次都会在 `.md` 文件更新时编译。(css hash 会变)。
 
 # 结论：
-github pages 不要使用 Jekyll。
+不使用 Jekyll。
