@@ -57,8 +57,6 @@ reboot ubuntu
 https://blog.csdn.net/netwalk/article/details/12952051
 
 
-
-
-## window firewall config
+如果ping 不通 192.168.56.101 需要配置 window firewall config
 
 https://blog.csdn.net/qq_2300688967/article/details/80356613
