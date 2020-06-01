@@ -20,7 +20,7 @@ https://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
 
 
 
-
+1.关闭ubuntu的防火墙 ufw disable
 
 安装node:
 ```
