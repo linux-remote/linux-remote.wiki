@@ -36,19 +36,18 @@ cnpm i supervisor -g
 
 设置->网络->网卡2->hostOnly->dhcp: min->192.168.56.101 max->192.168.56.101
 
-启动ubuntu
+### ubuntu < 18.04 netwrok setting
 
 sudo vim /etc/network/interfaces
 
----------------------------------------------
-
+```
 auto enp0s8
 
 iface enp0s8 inet dhcp
 
----------------------------------------------
-
-
+```
+### ubuntu >= 18.04 netwrok setting
+https://oldtang.com/2314.html
 
 
 reboot ubuntu
