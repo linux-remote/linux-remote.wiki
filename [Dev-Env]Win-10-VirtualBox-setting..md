@@ -23,13 +23,14 @@ https://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
 
 
 安装node:
-
+```
 curl -L https://git.io/n-install | bash
 cd ./n/bin
 ./n 8.9.3
 npm install n -g
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 cnpm i supervisor -g
+```
 网卡设置
 关闭ubuntu
 
