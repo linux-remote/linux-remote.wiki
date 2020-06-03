@@ -55,6 +55,8 @@ https://oldtang.com/2314.html
 
 reboot ubuntu
 
+共享文件夹权限： `sudo usermod -aG vboxsf linux-remote`
+
 安装SSH-server: sudo apt-get install openssh-server
 
 https://blog.csdn.net/netwalk/article/details/12952051
