@@ -16,9 +16,11 @@
 
 https://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
 
+共享文件夹权限：
 
+`sudo usermod -aG vboxsf linux-remote`
 
-
+https://blog.csdn.net/superbfly/article/details/50844206
 
 1.关闭ubuntu的防火墙 ufw disable
 
