@@ -63,11 +63,11 @@ network:
   ethernets:
     enp0s8:
       addresses:
-        - 192.168.56.101/24
-      gateway4: 192.168.56.100
+      - 192.168.56.101/24
       nameservers:
-        addresses: [223.5.5.5,223.6.6.6]
+        addresses: [223.5.5.5, 223.6.6.6]
   version: 2
+
 ```
 
 reboot ubuntu
