@@ -36,7 +36,7 @@ cnpm i supervisor -g
 网卡设置
 关闭ubuntu
 
-/*
+<!--
 主机设置 -> 网络 -> 网卡2 -> hostOnly
 
 vmbox -> 管理 -> 主机网络管理器 -> 选中 hostonly 网卡 -> 属性 -> dhcp: min->192.168.56.101 max->192.168.56.101<br>
@@ -51,7 +51,8 @@ auto enp0s8
 
 iface enp0s8 inet dhcp
 
-```*/
+```
+-->
 ### ubuntu >= 18.04 netwrok setting
 https://oldtang.com/2314.html
 ```
