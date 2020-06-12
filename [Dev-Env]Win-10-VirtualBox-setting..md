@@ -73,7 +73,7 @@ network:
 reboot ubuntu
 
 ### 不要使用 SSH
-使用 telnet, 它会一直保持连接，即使window待机睡眠也不会断。而SSHx经常会断开。
+使用 telnet, 它会一直保持连接，即使window待机睡眠也不会断。而SSH长时间不用就会断开。
 
 共享文件夹权限： `sudo usermod -aG vboxsf linux-remote`
 
