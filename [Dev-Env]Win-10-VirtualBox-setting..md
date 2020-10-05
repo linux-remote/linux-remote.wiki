@@ -82,10 +82,10 @@ network:
   version: 2
 
 ```
-
+### 安装 telnetd
+```
+apt-get update
+apt-get upgrade
+apt-get install telnetd
+```
 reboot ubuntu
-
-### 其它
-如果ping 不通 192.168.56.101 需要配置 window firewall config
-
-https://blog.csdn.net/qq_2300688967/article/details/80356613
