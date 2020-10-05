@@ -9,7 +9,7 @@
 新建-> 类型:linux 版本:Ubuntu(64-bit) 名字:linux-remote
 
 下一步->下一步->下一步->创建
-
+加载 server 版 iso：`ubuntu-20.04-live-server-amd64.iso`, 不要装 desktop 版， 那玩意真机上都很卡。
 安装
 
 设置共享文件夹:
