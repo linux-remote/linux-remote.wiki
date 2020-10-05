@@ -10,7 +10,10 @@
 
 下一步->下一步->下一步->创建
 加载 server 版 iso：`ubuntu-20.04-live-server-amd64.iso`, 不要装 desktop 版， 那玩意真机上都很卡。
-安装
+
+安装 断网装快
+选择安装 SSH server？ 不要装, 内部通信使用 telnet 就好, 它会一直保持连接，即使window待机睡眠也不会断。而SSH长时间不用就会断开。<br>
+telnet 使用 putty，很稳。比 window 自己的好用（颜色格式不会乱）。
 
 设置共享文件夹:
 
@@ -75,7 +78,7 @@ reboot ubuntu
 ### 不要使用 SSH
 使用 telnet, 它会一直保持连接，即使window待机睡眠也不会断。而SSH长时间不用就会断开。
 
-使用 putty.
+
 
 共享文件夹权限： `sudo usermod -aG vboxsf linux-remote`
 
