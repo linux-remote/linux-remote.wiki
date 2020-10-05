@@ -36,14 +36,8 @@ https://blog.csdn.net/superbfly/article/details/50844206
 
 
 ### 安装node:
-```
-curl -L https://git.io/n-install | bash
-cd ./n/bin
-./n 8.9.3
-npm install n -g
-npm install -g cnpm --registry=https://registry.npm.taobao.org
-cnpm i supervisor -g
-```
+https://github.com/nodesource/distributions/blob/master/README.md
+
 ### 网卡设置
 关闭ubuntu的防火墙 
 ```
