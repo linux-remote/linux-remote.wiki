@@ -16,7 +16,7 @@ npm run pro
 
 Dev 有用的参数: `--dry-run`
 # 生成
-./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/entrance-80 -d demo.linux-remote.org
+./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/entrance-80/certbot-web-root/ -d demo.linux-remote.org
 
 [参考](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)
 ## 坑
