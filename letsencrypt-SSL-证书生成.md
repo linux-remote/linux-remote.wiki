@@ -1,4 +1,10 @@
 # 停服务证书生成
+获取 certbot-auto
+```sh
+wget https://dl.eff.org/certbot-auto
+chmod a+x certbot-auto
+```
+
 [不使用泛域名](https://community.letsencrypt.org/t/wildcard-certificate-using-webroot-certbot/56586/2)
 
 Dev 有用的参数: `--dry-run`
