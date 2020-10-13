@@ -30,5 +30,5 @@ certbot 的临时文件不是直接放在 webroot 的，而是 webroot 下的 `.
 - `/etc/letsencrypt/live`
 - `/etc/letsencrypt/renewal`
 
-[参考](https://community.letsencrypt.org/t/correct-way-to-completely-remove-issued-certificate-s-for-a-domain/7409/5)
+[参考](https://community.letsencrypt.org/t/correct-way-to-completely-remove-issued-certificate-s-for-a-domain/7409/5)<br>
 [安装certbot](https://www.jianshu.com/p/23aa1eef5b23)
