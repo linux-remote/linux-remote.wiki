@@ -4,12 +4,19 @@
 wget https://dl.eff.org/certbot-auto
 chmod a+x certbot-auto
 ```
+配置80端口接收服务器
+```
+cd /opt
+git clone https://github.com/hezedu/entrance-80.git --depth=1
+cd entrance-80
+npm run pro
+```
 
 [不使用泛域名](https://community.letsencrypt.org/t/wildcard-certificate-using-webroot-certbot/56586/2)
 
 Dev 有用的参数: `--dry-run`
 # 生成
-./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/public -d demo.linux-remote.org
+./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/entrance-80 -d demo.linux-remote.org
 
 [参考](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)
 ## 坑
