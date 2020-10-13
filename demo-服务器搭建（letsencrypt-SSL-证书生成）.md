@@ -39,12 +39,21 @@ cp privkey1.pem /opt/linux-remote/secure/privkey.pem
 cp fullchain1.pem /opt/linux-remote/secure/fullchain.pem
 chown -R linux-remote /opt/linux-remote/secure
 ```
+## 开启注册服务
+```
+cd /opt
+git clone https://github.com/linux-remote/demo-adduser-server.git --depth=1
+cd demo-adduser-server
+npm run pro
+```
+<!-- 
 ### 删除不要的域名
 需要清理下面三个文件夹：
 
 - `/etc/letsencrypt/archives`
 - `/etc/letsencrypt/live`
 - `/etc/letsencrypt/renewal`
+-->
 ## 参考
 [参考](https://community.letsencrypt.org/t/correct-way-to-completely-remove-issued-certificate-s-for-a-domain/7409/5)<br>
 [生成](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)<br>
