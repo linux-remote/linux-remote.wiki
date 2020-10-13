@@ -18,7 +18,7 @@ Dev 有用的参数: `--dry-run`
 # 生成
 ./certbot-auto certonly --webroot --agree-tos --email hezedu@hotmail.com --webroot-path /opt/entrance-80/certbot-web-root/ -d demo.linux-remote.org
 
-[参考](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)
+
 ## 坑
 ### webroot
 certbot 的临时文件不是直接放在 webroot 的，而是 webroot 下的 `.well-known/acme-challenge/`。 所以你需要: `mkdir -p .well-known/acme-challenge/`
@@ -36,6 +36,7 @@ certbot 的临时文件不是直接放在 webroot 的，而是 webroot 下的 `.
 - `/etc/letsencrypt/archives`
 - `/etc/letsencrypt/live`
 - `/etc/letsencrypt/renewal`
-
+## 参考
 [参考](https://community.letsencrypt.org/t/correct-way-to-completely-remove-issued-certificate-s-for-a-domain/7409/5)<br>
+[生成](https://moxo.io/blog/2018/01/30/obtain-and-renew-tls-certs-using-letsencrypt/)<br>
 [安装certbot](https://www.jianshu.com/p/23aa1eef5b23)
