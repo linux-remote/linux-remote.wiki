@@ -30,6 +30,7 @@ certbot 的临时文件不是直接放在 webroot 的，而是 webroot 下的 `.
 ### 配置文件
 它是根据 /etc/letsencrypt/renewal/你的域名.conf 来更新的。如果你之前用了ngnix 后来又不用了，就得修改该配置文件。我是删了，结果只好拷了个别的过来。
 
+### 配置项目 SSL 证书
 ```
 mkdir /opt/linux-remote/secure
 chmod 700 /opt/linux-remote/secure
